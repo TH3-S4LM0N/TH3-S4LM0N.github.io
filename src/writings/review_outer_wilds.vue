@@ -1,8 +1,14 @@
 <script setup lang="ts"></script>
 
+<!--
+Topics Tawanda suggests to cover more
+- Getting dad to play
+- Consenting to the end of the world
+-->
+
 <template>
   <div style="font-size: 1.1rem">
-    <p>Mixed from multiple reviews I've written and commentary as of 10/6/2026 | First Draft</p>
+    <p>Mixed from multiple reviews I've written and commentary as of 10/6/2026 | 2nd Draft</p>
     <h3 style="margin-bottom: 0">I (don't) Want to Forget</h3>
     <p style="margin-bottom: 1em; font-size: 0.9rem">
       An <a href="https://store.steampowered.com/app/753640/Outer_Wilds/">Outer Wilds</a> Essay
@@ -19,26 +25,32 @@
     <el-divider />
     <p>The Premise:</p>
     <p>
-      You are a member of Outer Wilds Ventures, a spacefaring organization exploring your little
-      solar system. You are about to go on your first journey out into the unknown, and uncover the
-      secrets of the Nomai, the ancient race that came before you hearthlings. Recently, a Nomai
-      statue was retreived, and as you pass by, it looks at you, and you see the past 22 minutes of
-      your life flash before your eyes, and then it's over. Nothing happens. So you embark on your
-      quest to understand life, with your choice of multiple planets, asteroids, and space debris to
-      explore. 22 minutes later, as you investigate an ancient city, or space station you don't
-      understand, you will hear a deep groaning, as if the universe itself was creaking on unoiled
-      hinges. A bright blue light will fill your vision, and the sun will explode.
+      You are a member of Outer Wilds Ventures, a spacefaring organization exploring your cozy
+      little solar system. You are about to go on your first journey out into the unknown, and
+      uncover the secrets of the Nomai, the ancient race that came before you hearthlings. Recently,
+      a Nomai statue was retreived, and as you pass by, it turns and looks you in the eyes, in the
+      soul, and you are paralyzed. You see the past 22 minutes of your life flash before your eyes,
+      and then it's over in an instant. The statue returns to normal, and nothing else happens. So
+      you acquire your launch codes and embark on your quest to understand life, with your choice of
+      multiple planets, asteroids, and space debris to explore. 22 minutes later, as you investigate
+      some ancient city, dark abyss, or space station you don't understand, you will hear a deep
+      groaning, as if the universe itself was creaking on unoiled hinges. A bright blue light will
+      fill your vision, and the sun will explode.
     </p>
-    <p>You will die.</p>
+    <p>You <i>will</i> die.</p>
     <p>
+      Once more the past 22 minutes of your life will flash before your eyes and you will see some
+      strange machine. And then you will wake up from the same campfire you cooked marshmallows at
+      just this morning. And you will do it again.
+      <!-- first edit
       And as your life flashes before your eyes, you will realize it is literally doing just that.
       The past 22 minutes of it at least. And then you will wake up from the same campfire you
-      cooked marshmallows at just this morning. And you will do it again.
+      cooked marshmallows at just this morning. And you will do it again. -->
     </p>
     <p>
-      As you cycle by cycle traverse your dying home, you will repeatedly see Nomai writing of the
-      Eye of the Universe, some cosmic force they searched for, something of meaning to them, which
-      apparently they found.
+      As you cycle by cycle traverse your dying home system, you will repeatedly see Nomai writing
+      of the Eye of the Universe, some cosmic force they searched for, something of meaning to them,
+      which apparently they found.
     </p>
     <el-divider />
     <p>
@@ -47,6 +59,7 @@
       try to convince my father to play it.
     </p>
     <p>
+      <!-- Keep Any% explicit here. I want the technical tone change for a section focused on design -->
       Outer Wilds uses what I will refer too as knowledge based progression. The current Any% world
       record speedrun for Outer Wilds (which is glitchless as there no major glitches to exploit) is
       6:55. While this is aided by precise movement and ship control, I could boot up the game right
@@ -57,9 +70,9 @@
     <ol>
       <li>
         Go to Ash Twin and get the thing that powers the thing that's making the looping happen.
-        (When you do this the looping ends. If you die on your way to Dark Bramble your save file is
-        deleted and all the information you have collected on your little datapad is gone. This
-        isn't realistically that big of a deal, but narratively you are consenting to the sun
+        (When you do this the looping ends. If you die to the big fish in Dark Bramble your save
+        file is deleted and all the information you have collected on your little datapad is gone.
+        This isn't realistically that big of a deal, but narratively you are consenting to the sun
         exploding for the last time. There is no going back.)
       </li>
       <li>
@@ -75,12 +88,24 @@
       do with it. You don't know what the Nomai did.
     </p>
     <p>
-      This is the first thing that makes Outer Wilds stand out for me. When I played it, it
+      This is what makes Outer Wilds stand out to me. I had already fallen in love with role-playing
+      games when I played Outer Wilds, and while storytelling was yet to be a passion for me, I
+      understood non-linear storytelling. I'm by no means saying that there aren't any more good
+      linear stories to be told, but humanity has been telling linear tales quite literally forever,
+      and non-linear storytelling is relatively new in the grand scheme of things. Even the most
+      basic and simple formats like non-chronological narratives only came into prominence in the
+      past three hundred years. Complex formats like disjointed narratives or God forbid the
+      incorporation of choice have only become mainstream in the modern age. There are so many
+      stories that were impossible to tell before the creation of the modern video game, and Outer
+      Wilds understands this. Non-linear progression was what made the concept of ludonarrative
+      click for me, and awoke that passion for storytelling.
+
+      <!-- This is the first thing that makes Outer Wilds stand out for me. When I played it, it
       completely changed my view of how a story was to be told. I was familiar with non-linear
       storytelling, I loved RPGs. I was not familiar with non-linear progression. I immediately
       became fascinated by alternative formats of storytelling, and it truly changed me at a deep
       level and I started writing and thinking critically about narratives; Outer Wilds made
-      something click in me.
+      something click in me. -->
     </p>
     <el-divider />
     <p>
@@ -97,12 +122,17 @@
     </p>
     <p>
       The high I experienced when completing Outer Wilds is the single best thing I have ever felt
-      in my life.
+      in my life, which is extremely melodramatic and emo of me to say, but is true.
     </p>
     <p>
-      After closing the game. I went for a 2 hour walk around my neighborhood, and was in almost a
+      <!-- After closing the game. I went for a 2 hour walk around my neighborhood, and was in almost a
       daze for 36 hours sorting through what I had just experienced and what it meant. My mother
-      thought I had caught the flu.
+      thought I had caught the flu. -->
+      After finishing the game, I went for a 2 hour walk around my neighborhood; no podcast, no
+      music, just processing. For almost 36 hours I was just in a daze, thinking about what I had
+      just experienced. It started the gears of critical thinking in my mind that have not stopped
+      since. I was so out of it my mother worried I was sick, and I had to convince her I was ok and
+      not depressed in lack of an actual explanation for what I was feeling.
     </p>
     <p>
       I want to forget Outer Wilds so I can experience just a fraction of that again. I've played
@@ -157,37 +187,85 @@
     </p>
     <p>
       What really scares me is that I won't remember. That by that time I'll have forgotten the
-      game. That the Timber Hearth tattooed next to the crucifix will have faded and just be another
-      thing I did when I was younger. Or even worse, I'll have a new favorite game.
+      game. That the Timber Hearth tattooed next to the crucifix on my forearm will have faded and
+      just be another thing I did when I was younger. Or even worse, I'll have a new favorite game.
     </p>
     <el-divider />
     <p>
       Andrew Prahlow's soundtrack is second only to Amos Roddy's for Citizen Sleeper. There's a
       melancholy in every track that reminds you that the world will end once the song finishes.
+      <!-- Tawanda said to expand on this, but I don't think I will. I like this as a simple statement. I'm not a musician and don't feel qualified to analyze it critically.-->
     </p>
     <p>
       I still listen to the music. It's in all my playlists, and even some of the ones it really
       doesn't belong in. The other day on a long drive
-      <a href="https://www.youtube.com/watch?v=XOrygf_iLhw">14.3 Billion Years</a> came on inbetween
+      <a href="https://www.youtube.com/watch?v=XOrygf_iLhw">14.3 Billion Years</a> came on after
       <a href="https://youtu.be/dpY_1vZQd_g?si=6LRhoXmSEZ_fieT9"
         >Another Nail for Your Coffin by Lamb of God</a
-      >
-      and <a href="https://www.youtube.com/watch?v=KPSNlRZWv0U">Metanoia by Convictions</a>. Maybe I
-      should forget the music too, but I don't know if I could take that. If I don't even listen to
-      the music, I'll forget all the emotions the game made me feel. I'll stop thinking about it,
-      and eventually I'll play something new and have a new favorite.
+      >. 14.3 Billion Years is this long dramatic track with different instruments representing
+      civilizations come and gone, and leading up to the end of yours and the end of a cycle. I
+      don't know if it's intentional, but it's the first track on the album, and I like that all of
+      time has come and gone and the album has just started. Maybe because the cycle will restart
+      and we'll do it all over again, or maybe because while the weight of the suns explosion feels
+      terrifying, but really it's just your little solar system that's exploding. The rest of the
+      universe will keep chugging on. I've cried to Outer Wilds twice. Once when I finished the game
+      obviously, but a second time on some random 3am night in 2023 when I was scrolling YouTube and
+      came across this video. Please watch it if you don't mind, it's only a minute.
     </p>
-    <p style="margin-top: 1em">
+    <br />
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/-8yLLMcmn6M?si=Nl7MF5uZdDpezuKt"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+        web-share;
+      "
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe
+    ><br />
+    <p>This feels like the right way to listen to the Outer Wilds soundtrack.</p>
+    <p>
+      Maybe I should forget the music too, but I don't know if I could take that. If I don't even
+      listen to the music, I'll forget all the emotions the game made me feel. I'll stop thinking
+      about it, and eventually I'll play something new and have a new favorite.
+    </p>
+    <p>
+      When drafting this essay, a friend asked me why the music is exempt from being forgotten, and
+      there's no good reason. I'm a hypocrite. I just feel like I'm losing a part of myself if I
+      give up music, which is a core part of how I relive and remember some of my favorite games. I
+      probably won't play Baldur's Gate 3 again for a long time. It's a long game and I've played
+      just about everything there is to play out of it, but
+      <a href="https://www.youtube.com/watch?v=-5oVZjtm4YY">I Want to Live</a> still gives me that
+      little hit when I'm dreaming of a little BG3.
+    </p>
+    <p>
+      The music of Outer Wilds reminds me of the part I most want to forget: how it made me feel.
+    </p>
+    <br />
+    <p>
       I still listen to some of the music I liked from early high school. It's honestly crap, and
-      it's really a struggle to get through some of this stuff I thought was peak. But I don't want
-      to forget. It hasn't even been six months since I graduated and I only talk to 4 people from
-      high school with any regularity.
+      it's really a struggle to get through some of this stuff I thought was amazing. But I don't
+      want to forget. It hasn't even been six months since I graduated and I only talk to 4 people
+      from high school with any regularity. It's a little bit of nostalgia, but I'm not old enough
+      for that for the most part. "... the oldest and strongest kind of fear is fear of the
+      unknown", famously said by Lovecraft. High school is the first major time period in my adult
+      life to end. My fear isn't even really that I'll forget it, it's that I don't know if I'll
+      forget it.
     </p>
     <p>
       Most of grade school was the worst time of my life (and most of my life). Junior year was ok
       and senior year was great. I would never go back and I do not miss it in the slightest though.
       I don't really want to remember most of school. It was not a good time or something I like
-      thinking about. I should want to forget it.
+      thinking about. I should want to forget it. I don't really know why it's important to me.
     </p>
     <el-divider />
     <p>
@@ -202,8 +280,14 @@
       concept of knowledge based progression could make many good games other than Outer Wilds, and
       not everything needs to be the best game ever.
     </p>
-    <p style="margin-bottom: 1em">
-      Tunic is a game I would describe as The Legend of Zelda meets Outer Wilds. The general premise
+    <p>
+      Tunic is a game that, in concept, I would describe as The Legend of Zelda meets Outer Wilds.
+      Now, to get it off my plate early, Tunic is not good. The 'in concept' two sentences ago is
+      doing heavy lifting. The general premise is classic Zelda, except all the text, in-world,
+      diagetic, and game UI, is in a language you must learn. Very Outer Wilds-y; learn the in game
+      language as you explore and then eventually translate something to solve a puzzle and reach
+      the ending. Once you know the language, boom, game is done in a jiffy and can't be replayed.
+      <!-- Tunic is a game I would describe as The Legend of Zelda meets Outer Wilds. The general premise
       is that it is like classic Zelda, except all the game, both in-world and out of it, such as UI
       elements, is in an ancient language you can't read. Tunic isn't really knowledge based, as
       even as you learn this language, your character will still gain abilities and get stronger.
@@ -211,8 +295,18 @@
       to English as your character learns the language. I like Tunic, and it's also replayable to
       some extent. This is why I can't make Outer Wilds, I care too much about choice and
       replayability, and I couldn't write a story in which the player is just along for the cosmic
-      ride.
+      ride. -->
     </p>
+    <p>
+      Tunic has mediocre combat and as your character in-game learns the language, it automatically
+      translates text for you the player, defeating the whole "learning the language" thing. In
+      combat, your character will gain abilities, and you the player will get more skilled, making
+      the game replayable. Tunic also features some choices in the narrative. This is why I can't
+      make Outer Wilds: The Spiritual Successor. I care too much about choice and consequence and
+      replayability, and I couldn't bring myself to write a story where the player is just along for
+      the cosmic ride.
+    </p>
+    <br />
     <p>
       I've been along for the cosmic ride for a lot of my life. In all honesty I've only developed
       an external image and personality in the past five or six months. I had interests and
