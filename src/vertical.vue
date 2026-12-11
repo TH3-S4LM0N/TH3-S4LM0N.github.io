@@ -5,6 +5,7 @@ import everything_game from './writings/everything_game.vue'
 import review_outer_wilds from './writings/review_outer_wilds.vue'
 import apathy from './writings/apathy.vue'
 import my_greatest_fear from './writings/my_greatest_fear.vue'
+import christian_artist from './writings/christian_artist.vue'
 </script>
 
 <template>
@@ -84,13 +85,7 @@ import my_greatest_fear from './writings/my_greatest_fear.vue'
       the assets (which it is admittedly not super heavy on) myself or with assistance from an
       artist.
     </p>
-    <div>
-      <center>
-        <img src="./images/chorosmenu.gif" width="100%" />
-        <br />
-        Main menu with placeholders
-      </center>
-    </div>
+    <p><a href="https://youtu.be/PwQdLyNPw54">The general pitch for the game.</a></p>
     <el-divider />
     <h3 style="font-family: 'Silkscreen'">Mods</h3>
     <p>
@@ -120,16 +115,19 @@ import my_greatest_fear from './writings/my_greatest_fear.vue'
     </div>
     <el-divider />
     <div>
-      <!-- <apathy class="writing-margin" />
+      <!--<christian_artist class="writing-margin" />
+      <el-divider />
+      <apathy class="writing-margin" />
       <el-divider /> -->
+      <pvguqb class="writing-margin" />
+      <el-divider />
       <my_greatest_fear class="writing-margin" />
       <el-divider />
       <review_outer_wilds class="writing-margin" />
       <el-divider />
       <everything_game class="writing-margin" />
       <el-divider />
-      <pvguqb class="writing-margin" />
-      <el-divider />
+
       <untitled_short_story class="writing-margin" />
       <el-divider />
       <p style="margin-bottom: 1em"><center>Thanks for looking at my stuff!</center></p>
