@@ -20,7 +20,9 @@
       <p>1. I got addicted to porn.</p>
       <p>2. I started work on what would become my first game, <i>Myst</i>.</p>
       <p>3. My faith became personally and seriously my own.</p>
-      <p>Each of these things intersect in ways that have defined my life today for the better.</p>
+      <p class="noindent">
+        Each of these things intersect in ways that have defined my life today for the better.
+      </p>
       <p class="marginp noindent"><b>Porn & Video Games</b></p>
       <p class="noindent">
         Of all the high school “first experiences with porn” that have been had by teenage boys
@@ -37,18 +39,19 @@
       <p style="text-align: right">- Traditional Christian Proverb<sup>2</sup></p>
       <br />
       <p>
-        The summer inbetween my freshman and sophmore year was idle. I didn't really understand what
-        the saying meant, I was young. I had a job and hobbies, but I had no work, no goal. My mind
-        was idle. That summer, I got back from a trip out to California, and was very excited. I was
-        not allowed to play M rated games at the time (and <i>technically</i> my mother has still
-        never said I can), but I had hyped myself up all trip, and was going to buy Fallout: New
-        Vegas on Steam when I got home. New Vegas is notorious for being about as stable as Dave
-        Blunts balancing on a wet noodle, and so to have a decent experience with it you need some
-        mods to make it run well on modern computers. If game developer and gooner are synonyms,
-        modder is the gaming equivelant of pornstar. The billisecond you open Nexus Mods you will
-        see like 23 Skyrim porn mods and that was it for 14 year old Blake William Blankenship. I
-        threw in a few "softcore" porn mods and I was off to the races. It got better at times, and
-        got worse most of the time, but that was the status quo for the next few years.
+        The summer inbetween my freshman and sophmore year was idle. I had heard that phrase
+        before—my father said it often—but I didn't really understand what the saying meant; I was
+        simply too young. I had a job and hobbies, but I had no Work, no goal. My mind was idle.
+        That summer, I got back from a trip out to California, and was very excited. I was not
+        allowed to play M rated games at the time (and <i>technically</i> my mother has still never
+        said I can), but I had hyped myself up all trip, and was going to buy Fallout: New Vegas on
+        Steam when I got home. New Vegas is notorious for being about as stable as Dave Blunts
+        balancing on a wet noodle, and so to have a decent experience with it you need some mods to
+        make it run well on modern computers. If game developer and gooner are synonyms, modder is
+        the gaming equivelant of pornstar. The billisecond you open Nexus Mods you will see like 23
+        Skyrim porn mods and that was it for 14 year old Blake William Blankenship. I threw in a few
+        "softcore" porn mods and I was off to the races. It got better at times, and got worse most
+        of the time, but that was the status quo for the next few years.
       </p>
       <p class="marginp noindent"><b>Porn & My Faith</b></p>
       <p class="noindent">
@@ -61,11 +64,10 @@
       <p>
         Somewhere along the way I got into the local hardcore<sup>3</sup> scene. This is what I
         thought at the time: Metal was the only thing that made me passionate without reason at the
-        time, and so because I “was a Christian” at the time, I listened to a lot of Christian
-        metalcore. It’s rather hard to have the two most important things in your life conflict, and
-        I eventually reached the point where I had to confront myself, and realize one had to go,
-        and while porn was an addiction, metal was something I deeply loved and I couldn’t live
-        without.
+        time, and so because I “was a Christian”, I listened to a lot of Christian metalcore. It’s
+        rather hard to have the two most important things in your life conflict, and I eventually
+        reached the point where I had to confront myself, and realize one had to go, and while porn
+        was an addiction, metal was something I deeply loved and I couldn’t live without.
       </p>
       <p>
         In looking back, this an incredibly poser coded train of thought. I was the Christian
@@ -124,9 +126,9 @@
       <p>
         When we broke up I let it go. I had just recently finished Myst and realized that it was
         flawed to the very core, and given up on that set of beliefs. At the time I was lost, but
-        I’d most likely fall under the category of a weak agnostic, or one who believes a deity
-        exists, but is undecided on the qualities of said deity and whether that deity has any
-        bearing on life. My prayers to said deity looked like such:
+        I’d most likely fall under the category of a weak agnostic<sup>5</sup>, or one who generally
+        believes a deity exists, but is undecided on the qualities of said deity and whether that
+        deity has any bearing on life. My prayers to said deity looked like such:
       </p>
 
       <div
@@ -180,7 +182,7 @@
           a stepping stone to deeper understanding of your faith, and while I firmly believe that
           there are no 100% solid and definitive arguments or proofs for most Christian topics
           (existence of God, resurrection etc.), I also firmly believe that there are no arguments
-          with even the slightest amount of stable ground against it<sup>5</sup>.
+          with even the slightest amount of stable ground against it<sup>6</sup>.
         </p>
         <p>
           Me and my dad don’t get along especially well. He’s not a bad person by any means, but he
@@ -216,12 +218,12 @@
           in it's fact. If you read a story and are convinced of it's message, does the story being
           literally true actually matter? In my opinion, Bible stories are just that, stories,
           written by humans. They are tales meant to teach principles, and should be analyzed and
-          thought through as philosophy and not as history. The Bible is a book of wisdom written by
-          men about God, and men are fallible. This applies to everything but the resurrection. It
-          is central and intensely important to Christianity that Jesus of Nazareth did actually
-          rise from the dead. I have always found the trilemna<sup>6</sup> to be a satisfying
-          explanation of Jesus Christ's divinity, although I understand many people debate more
-          rigorous evidential claims of the Christ.
+          thought through as philosophy and not as history<sup>7</sup>. The Bible is a book of
+          wisdom written by men about God, and men are fallible. This applies to everything but the
+          resurrection. It is central and intensely important to Christianity that Jesus of Nazareth
+          did actually rise from the dead. I have always found the trilemna<sup>8</sup> to be a
+          satisfying explanation of Jesus Christ's divinity, although I understand those who debate
+          more rigorous evidential claims of the Christ.
         </p>
         <p>
           Many people raised Christian do not get a chance to re-evaluate their faith. To some
@@ -256,22 +258,45 @@
       </p>
       <p class="noindent"><sup>4</sup> Nihilism and suicide are synonymous terms in my book.</p>
       <p class="noindent">
-        <sup>5</sup> To be clear, by this I am not forwarding the argument from ignorance fallacy
+        <sup>5</sup> As opposed to a strong agnostic, one who firmly believes a deity exists, has
+        discernable features but is once again irrelevant to daily life for a variety of reasons.
+      </p>
+    </div>
+    <div
+      style="font-family: 'Times New Roman', Times, serif; font-size: 1.1rem; line-height: 1.5rem"
+    >
+      <p class="noindent">
+        <sup>6</sup> To be clear, by this I am not forwarding the argument from ignorance fallacy
         many of the mentioned debate bros like to posit. I am simply stating salvation is an
         intensely inter-personal and emotional affair, and rationale alone cannot bring it about.
       </p>
       <p class="noindent">
-        <sup>6</sup> The Trilemna is an argument posited by C.S. Lewis primarily in
+        <sup>7</sup> Another argument that I find relevant but does not slot well into this
+        paragraph is that of precedent. If the Bible was A. meant to be read as a book of philosophy
+        and B. meant for everyone (which is an assumption I will take the liberty of making although
+        not entirely agreed upon), it was a good (bare minimum) thousand years before it's time. The
+        reading of philosophy as a non-scholastic activity would not come around for a long long
+        while. For most of the history of mankind, morality was conveyed through stories or
+        proverbs. The Bible is almost entirely made up of stories, except for a few books of
+        proverbs (most notably Proverbs). Despite the new testament being written 300 years after
+        the peak of ancient greek philosophy, and despite most of it's writers being Grecko-Roman
+        Jews who could read and write Hebrew, Ancient Greek, and Latin, and would surely have been
+        aware of the somewhat new style of writing known as philosophy, there is just about nothing
+        in terms of philosophic dialogue or discussion in the Bible.
+      </p>
+      <p class="noindent">
+        <sup>8</sup> The Trilemna is an argument posited by C.S. Lewis primarily in
         <i>Mere Christianity</i>. It argues Jesus was one of 3 things: Lord, Liar, or Lunatic. If he
         was a liar, the unanimous and widespread historical accounts of his miracles being
         legitimate would be the greatest hoax ever in the history of mankind. As the unquestionable
         most important figure in human history, the burden of that history and account of it would
         surely have revealed at least one definitive account of how he performed the deception of at
         least one of his miracles. If he was a lunatic who genuinely believed he was the son of God,
-        the consistency of his teaching is incredible. The argument that Jesus is a lunatic is also
-        a modern invention. In historical accounts from the time, he was called many things, from a
-        homosexual (which they heavily associated with blasphemy) to the devil himself, but he was
-        never seriously accused of being crazy. That leaves only Lord.
+        the consistency of his teaching is incredible, and it still doesn't account for the stories
+        of miracles. The argument that Jesus is a lunatic is also a modern invention. In historical
+        accounts from the time, he was called many things, from a homosexual (which they heavily
+        associated with blasphemy) to the devil himself, but he was never seriously accused of being
+        crazy. That leaves only Lord.
       </p>
       <p>
         Trilemna is a misnomer as in <i>Mere Christianity</i> C.S. Lewis actually addresses a 4th
